@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thomasargo.github.io/the-argo-collection-site/sitemap.xml
