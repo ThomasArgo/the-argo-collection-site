@@ -1,0 +1,1 @@
+function m(o,n){const e=getComputedStyle(document.documentElement).getPropertyValue(`--motion-${o}`).trim(),t=Number.parseFloat(e)*(e.endsWith("ms")?1:1e3);return Number.isFinite(t)&&t>=0?t:n}export{m};
